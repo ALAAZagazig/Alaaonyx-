@@ -1,0 +1,8 @@
+{
+  "name": "Remix: مشكاة علاء مختار للغة العربية",
+  "description": "تطبيق ذكي يساعد الطلاب في تلخيص نصوص اللغة العربية، استخراج القواعد النحوية واللغوية، معاني المفردات، ومواطن الجمال من أي كتاب أو مستند مرفق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

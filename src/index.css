@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Tajawal", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Amiri", Georgia, serif;
+  --color-natural-bg: #FDFCF0;
+  --color-natural-text: #3A3530;
+  --color-natural-olive: #5A5A40;
+  --color-natural-sand: #8B7E66;
+  --color-natural-border: #E5D3B3;
+  --color-natural-muted: #A0937D;
+  --color-natural-card: #FAF9F6;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Set direction to RTL for Arabic */
+html {
+  direction: rtl;
+}
